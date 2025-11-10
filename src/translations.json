@@ -1,0 +1,16 @@
+{
+    "en": {
+        "dashboard": "Dashboard",
+        "stressInput": "Input stress",
+        "exercises": "Exercises",
+        "visualization": "Visualization",
+        "settings": "Settings"
+    },
+    "sl": {
+        "dashboard": "Nadzorna plošča",
+        "stressInput": "Vnos stresa",
+        "exercises": "Vaje",
+        "visualization": "Vizualizacija",
+        "settings": "Nastavitve"
+    }
+}

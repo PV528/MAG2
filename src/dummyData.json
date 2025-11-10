@@ -1,0 +1,45 @@
+{
+    "stressEntries": [
+        {
+            "date": "2024-05-02",
+            "level": 3,
+            "description": "Rahla anksioznost",
+            "category": "delo"
+        },
+        {
+            "date": "2024-05-03",
+            "level": 7,
+            "description": "Velik stres zaradi projekta",
+            "category": "delo"
+        },
+        {
+            "date": "2024-05-04",
+            "level": 2,
+            "description": "Sproščen vikend",
+            "category": "odnosi"
+        }
+    ],
+    "biometricData": [
+        {
+            "date": "2024-05-02",
+            "heartRate": 75,
+            "hrv": 65,
+            "spo2": 98,
+            "steps": 8000
+        },
+        {
+            "date": "2024-05-03",
+            "heartRate": 95,
+            "hrv": 50,
+            "spo2": 97,
+            "steps": 5000
+        },
+        {
+            "date": "2024-05-04",
+            "heartRate": 70,
+            "hrv": 70,
+            "spo2": 99,
+            "steps": 12000
+        }
+    ]
+}
